@@ -1,0 +1,50 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background: #FFFFFF;
+    color: #0D1421;
+    min-height: 100vh;
+}
+
+.logo { display: flex; align-items: center; gap: 16px; margin-bottom: 40px; }
+.logo-text { font-weight: 600; font-size: 24px; color: #354153; }
+
+.header-divider {
+    position: absolute;
+    left: 0; right: 0; top: 96px;
+    height: 1px; background: #EAECF0;
+}
+
+.header {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    margin-bottom: 24px; 
+    padding-bottom: 24px;
+    margin-left: 200px;
+    margin-right: 200px;
+    background: #FFFFFF; 
+}
+
+.header-name {
+    display: flex; 
+    justify-content: space-between; 
+    gap: 20px;
+
+}
+
+.page-title { font-size: 30px; font-weight: 600; }
+
+.files-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(480px, 1fr));
+    gap: 32px;
+}
+
+.file-card {
+    background: #FFFFFF;
+    border: 1px solid #EAECF0;
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    gap: 16px;
+}
